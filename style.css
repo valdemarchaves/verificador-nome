@@ -1,0 +1,29 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 40px;
+    text-align: center;
+}
+
+input{
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 8px;
+}
+
+button{
+    padding: 10px 20px;
+    font-size: 16px;
+    background: rgb(14, 131, 14);
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+
+}
+button:hover{
+    font-size: 15px;
+}
+#resultado {
+    margin: 15px;
+    font-size: 16px;
+    font-weight: bold;
+}
